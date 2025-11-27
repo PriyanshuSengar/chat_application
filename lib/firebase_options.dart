@@ -83,4 +83,5 @@ class DefaultFirebaseOptions {
     authDomain: 'chatappliaction-9527c.firebaseapp.com',
     storageBucket: 'chatappliaction-9527c.firebasestorage.app',
   );
+
 }

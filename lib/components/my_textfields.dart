@@ -4,11 +4,13 @@ class MyTextField extends StatelessWidget {
   final String hintText;
   final bool obscuretext;
   final TextEditingController controller;
+  final FocusNode ? focusNode;
   const MyTextField({
     super.key,
     required this.hintText,
     required this.obscuretext,
     required this.controller,
+    this.focusNode,
   });
   @override
   Widget build(BuildContext context) {
@@ -17,6 +19,7 @@ class MyTextField extends StatelessWidget {
       child: TextField(
         controller: controller,
         obscureText: obscuretext,
+        focusNode: focusNode,
         decoration: InputDecoration(
           enabledBorder: OutlineInputBorder(
             borderSide: BorderSide(

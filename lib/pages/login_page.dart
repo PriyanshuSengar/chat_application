@@ -1,4 +1,4 @@
-import 'package:chat_application/auth/auth_service.dart';
+import 'package:chat_application/Services/auth/auth_service.dart';
 import 'package:chat_application/components/my_button.dart';
 import 'package:chat_application/components/my_textfields.dart';
 import 'package:flutter/material.dart';
@@ -21,6 +21,7 @@ class LoginPage extends StatelessWidget {
       );
     } catch (e) {
       showDialog(
+        // ignore: use_build_context_synchronously
         context: context,
         builder: (context) => AlertDialog(title: Text(e.toString())),
       );
